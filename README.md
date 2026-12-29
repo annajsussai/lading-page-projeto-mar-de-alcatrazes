@@ -14,12 +14,14 @@
   <img src="https://img.shields.io/badge/Ano-2026-006400" alt="Ano 2026">
 </div>
 
+<div align="center">
+  <p><a href="https://labecmar.com"><strong>🔗 Acesse o projeto</strong></a></p>
+  <p><a href="https://github.com/annajsussai/prototipo-projeto-alcatrazes">💻 Repositório</a></p>
+</div>
+
 Site institucional do projeto **Mar de Alcatrazes**, do **Laboratório de Ecologia e Conservação Marinha (LABECMar/UNIFESP)**, com cinco anos (2021–2025) de monitoramento de invertebrados, peixes e fatores abióticos no Arquipélago dos Alcatrazes, litoral norte de São Paulo.
 
 Site de página única, em HTML, CSS e JavaScript puro, que apresenta a pesquisa e reúne os principais produtos do projeto: a reportagem-síntese, o documentário e o livro. O público-alvo são estudantes, educadores e apoiadores da conservação dos oceanos.
-
-🔗 **Produção:** [https://labecmar.com](https://labecmar.com)<br>
-💻 **Repositório:** [github.com/annajsussai/prototipo-projeto-alcatrazes](https://github.com/annajsussai/prototipo-projeto-alcatrazes)
 
 <div align="center">
   <img src="./preview/demo.gif" alt="Demonstração da navegação pelo site Mar de Alcatrazes" width="100%">
@@ -105,4 +107,4 @@ Site de página única, em HTML, CSS e JavaScript puro, que apresenta a pesquisa
 
 ---
 
-*Site desenvolvido para o projeto Mar de Alcatrazes, LABECMar/UNIFESP - Santos, SP (2026).*
+<p align="center"><em>Site desenvolvido para o projeto Mar de Alcatrazes, do LABECMar/UNIFESP (Santos, SP, 2026), que reúne cinco anos de pesquisa e conservação marinha no Arquipélago dos Alcatrazes.</em></p>
